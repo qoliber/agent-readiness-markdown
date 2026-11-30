@@ -1,8 +1,8 @@
 {
     "name": "qoliber/agent-readiness-markdown",
-    "description": "Expose Agent Readiness search in Markdown Content storefront pages.",
+    "description": "Qoliber Agent Readiness Markdown: expose Agent Readiness search in Markdown Content storefront pages.",
     "type": "magento2-module",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "license": "MIT",
     "authors": [
         {
@@ -27,7 +27,8 @@
         "ai-agents"
     ],
     "require": {
-        "php": "^8.3",
+        "php": "~8.3.0 || ~8.4.0 || ~8.5.0",
+        "magento/framework": "^103.0",
         "qoliber/agent-readiness": "^1.0",
         "qoliber/markdown-content": "^1.0"
     },
@@ -41,5 +42,6 @@
         "exclude-from-classmap": [
             "Test/"
         ]
-    }
+    },
+    "minimum-stability": "stable"
 }
